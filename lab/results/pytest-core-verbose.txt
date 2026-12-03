@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\leson\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\K5-L3L4-Track2-DAY19-LeHoangSon-2A202603662-Lakehouse-AI-Data
+configfile: lab\config\pytest.ini
+plugins: anyio-4.16.0
+collecting ... collected 10 items / 2 deselected / 8 selected
+
+lab/tests/autograder/test_lab.py::test_m1_run_manifest_pins_snapshot_model_prompt_and_index PASSED [ 12%]
+lab/tests/autograder/test_lab.py::test_m1_time_travel_reconstructs_v1_from_manifest_without_rollback PASSED [ 25%]
+lab/tests/autograder/test_lab.py::test_m2_direct_path_blocks_writes_and_catalog_commits_atomically PASSED [ 37%]
+lab/tests/autograder/test_lab.py::test_m3_logical_delete_hides_from_latest_but_keeps_prior_snapshot_and_file PASSED [ 50%]
+lab/tests/autograder/test_lab.py::test_m3_expire_snapshots_and_orphan_cleanup_physically_purge_recalled_file PASSED [ 62%]
+lab/tests/autograder/test_lab.py::test_m4_incremental_reembed_only_embeds_changed_content_hashes PASSED [ 75%]
+lab/tests/autograder/test_lab.py::test_m4_vector_coexistence_preserves_old_and_new_mrl_dimensions PASSED [ 87%]
+lab/tests/autograder/test_lab.py::test_m5_partition_pruning_skips_non_matching_depot_and_region_files PASSED [100%]
+
+======================= 8 passed, 2 deselected in 0.35s =======================
